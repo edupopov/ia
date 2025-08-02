@@ -4,6 +4,7 @@ Projeto desenvolvido para o MBA em Machine Learning Engineering - FIAP
 Autor: Eduardo Popovici
 Badges do autor: https://www.credly.com/users/eduardo-popovici/badges#credly
 Linktree o Popovici: https://linktr.ee/edupopov
+Vídeo: https://drive.google.com/file/d/16HxuX45JKAbGf0dmQNMonoZpXxYB9Cin/view?usp=drive_link
 
 ----------------------------------------
 DESCRIÇÃO
